@@ -1,3 +1,4 @@
+//
 class Solution {
     public int distributeCandies(int[] candyType) {
         int n = candyType.length / 2;
